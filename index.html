@@ -5568,11 +5568,112 @@
     }
 
   </style>
+<style>
+.l3dx-sale{
+  position:relative;isolation:isolate;overflow:hidden;
+  display:grid;place-items:center;min-height:clamp(174px,22cqw,284px);
+  padding:clamp(18px,2.2cqw,28px) 0;color:#fffae9;text-align:center;text-decoration:none;
+  background:radial-gradient(ellipse at 50% 108%,#ff4360 0%,transparent 62%),
+             linear-gradient(110deg,#c90641,#ec1649 46%,#df0c40 78%,#c5053d)
+}
+
+.l3dx-sale:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.l3dx-sale::before{
+  content:"";position:absolute;inset:0;z-index:-3;opacity:.72;
+  background:radial-gradient(circle at 14% 34%,#ffebc6 1.2px,transparent 1.9px) 0 0/143px 113px,
+             radial-gradient(circle at 83% 70%,#fffbea 1px,transparent 1.5px) 0 0/101px 83px,
+             radial-gradient(circle at 46% 52%,#fff9 1.6px,transparent 2.2px) 0 0/185px 147px;
+  mask-image:linear-gradient(90deg,black 22%,transparent 41%,transparent 59%,black 78%)
+}
+.l3dx-sale-art{position:absolute;z-index:-1;pointer-events:none;display:flex;align-items:center;justify-content:center;filter:drop-shadow(0 6px 6px #60001d35)}
+.l3dx-sale-art img{
+  width:auto;height:auto;max-width:100%;max-height:100%;min-width:0;flex:none;
+  -webkit-mask-image:var(--fade);mask-image:var(--fade);
+}
+.l3dx-sale-tree{
+  --fade:linear-gradient(black 76%,transparent 84%),
+    radial-gradient(ellipse 49% 15% at 49% 86%,black 46%,#0009 65%,#0002 86%,transparent 100%),
+    radial-gradient(ellipse 31% 21% at 34% 81%,black 90%,transparent 100%);
+}
+.l3dx-sale-stocking{
+  --fade:linear-gradient(black 66%,transparent 76%),
+    radial-gradient(ellipse 49% 17% at 51% 79%,black 54%,#0008 72%,#0002 87%,transparent 100%);
+}
+.l3dx-sale-tree{left:3%;bottom:0;width:25%;height:98%}
+.l3dx-sale-stocking{right:3.5%;bottom:-1%;width:24%;height:105%;transform:rotate(7deg)}
+.l3dx-sale-copy{display:grid;justify-items:center;gap:clamp(9px,1cqw,14px)}
+.l3dx-sale-title{font-size:clamp(20px,3.15cqw,41px);font-weight:700;line-height:1;letter-spacing:calc(-.045em + min(2px,.065em));text-transform:uppercase;white-space:nowrap;transform-origin:center}
+.l3dx-sale strong{font-size:clamp(68px,10.2cqw,132px);line-height:.96;font-weight:700;letter-spacing:-.055em;padding-right:.07em;padding-bottom:.045em}
+.l3dx-sale-link{display:inline-flex;align-items:center;gap:.8em;background:#fffae9;color:#ab0035;border-radius:40px;padding:.7em 1.4em;font-size:clamp(14px,1.42cqw,18px);font-weight:700;letter-spacing:-.025em}
+.l3dx-sale-link svg{width:1em;height:1em}
+.l3dx-sale:hover .l3dx-sale-link{background:white;color:#840024}
+.l3dx-glint{position:absolute;z-index:-2;width:clamp(12px,1.65cqw,22px);aspect-ratio:1;background:#ffe6a3;clip-path:polygon(50% 0,60% 39%,100% 50%,60% 60%,50% 100%,40% 60%,0 50%,40% 39%)}
+.l3dx-glint:nth-of-type(1){left:5%;top:26%;--speed:11s;--phase:-6s}
+.l3dx-glint:nth-of-type(2){left:28%;bottom:24%;width:1.1%;--speed:14s;--phase:-3s}
+.l3dx-glint:nth-of-type(3){right:29%;top:28%;--speed:12s;--phase:-9s}
+.l3dx-glint:nth-of-type(4){right:5%;top:23%;width:1.1%;--speed:15s;--phase:-6s}
+@media (prefers-reduced-motion:no-preference){
+  .l3dx-sale::before{animation:snowXmasDrift 24s linear infinite}
+  .l3dx-glint{animation:starXmasDrift var(--speed) linear var(--phase) infinite}
+  .l3dx-sale-art img{transform-origin:50% 52%}
+  .l3dx-sale-tree img{animation:treeXmasDrift 12s steps(1,end) -2s infinite}
+  .l3dx-sale-stocking img{animation:sockXmasDrift 11s steps(1,end) -6s infinite}
+}
+@keyframes snowXmasDrift{
+  to{background-position:143px -113px,101px -83px,185px -147px}
+}
+@keyframes starXmasDrift{
+  0%{transform:translate(-32px,30px) scale(.5);opacity:0}
+  24%{opacity:.9}
+  50%{transform:translate(0,0) scale(1);opacity:1}
+  76%{opacity:.85}
+  100%{transform:translate(32px,-30px) scale(.5);opacity:0}
+}
+@container (max-width:680px){
+  .l3dx-sale{min-height:clamp(158px,32cqw,200px);padding:17px 0 21px}
+  .l3dx-sale-art{align-items:flex-end}
+  .l3dx-sale-tree{left:-1%;width:26%;height:82%;object-position:center bottom;bottom:1%}
+  .l3dx-sale-stocking{right:0;bottom:1%;height:92%;width:25%;object-position:center bottom}
+  .l3dx-sale-title{font-size:clamp(12px,3.9cqw,25px)}
+  .l3dx-sale strong{font-size:clamp(41px,12.6cqw,80px)}
+  .l3dx-sale-link{font-size:clamp(12px,2.6cqw,15px);padding:.66em 1em;gap:.5em}
+  .l3dx-glint:nth-of-type(2),.l3dx-glint:nth-of-type(3){display:none}
+}
+
+#l3dx-banner{container-type:inline-size;width:100%;margin:0 auto 18px;position:relative;z-index:1}
+#l3dx-banner *{box-sizing:border-box;font-family:Arial,Helvetica,sans-serif}
+#l3dx-banner .l3dx-sale{border-radius:10px;color:#fffae9;text-decoration:none}
+#l3dx-banner .l3dx-sale strong{font-family:Arial,Helvetica,sans-serif;color:inherit;white-space:nowrap}
+#l3dx-banner .l3dx-sale-art img{display:block;object-fit:contain;opacity:1;border:0;border-radius:0;margin:0}
+#l3dx-banner .l3dx-sale-copy{gap:clamp(7px,1cqw,14px)}
+#l3dx-banner .l3dx-sale-title{font-size:3.45cqw}
+#l3dx-banner .l3dx-sale-link svg{transform:rotate(-90deg)}
+@container (max-width:680px){
+ #l3dx-banner .l3dx-sale{min-height:0;padding:4cqw 0}
+ #l3dx-banner .l3dx-sale strong{font-size:11.4cqw}
+ #l3dx-banner .l3dx-sale-title{font-size:3.65cqw}
+ #l3dx-banner .l3dx-sale-link{font-size:3.1cqw}
+}
+</style>
 </head>
 
 <body id="top">
 <div class="viewport-stage" id="viewportStage">
   <main class="page" id="designPage">
+<div id="l3dx-banner"><a class="l3dx-sale" id="christmas" href="https://superhivemarket.com/creators/lazy3d" target="_blank" rel="noopener noreferrer" aria-label="Lazy3D Christmas Sale — 60% OFF all add-ons. View the offers">
+  <span class="l3dx-sale-art l3dx-sale-tree"><img src="https://vladislavmaltsev3d.github.io/cameramaster_free/media/Tree-Gifts-web-1000.webp" width="1000" height="1105" alt=""></span>
+  <i class="l3dx-glint" aria-hidden="true"></i><i class="l3dx-glint" aria-hidden="true"></i>
+  <i class="l3dx-glint" aria-hidden="true"></i><i class="l3dx-glint" aria-hidden="true"></i>
+  <span class="l3dx-sale-copy">
+    <span class="l3dx-sale-title">Lazy3D Christmas Sale</span>
+    <strong>60% OFF</strong>
+    <span class="l3dx-sale-link">Shop all add-ons
+      <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M10 2v15M3 10l7 7 7-7"/></svg>
+    </span>
+  </span>
+  <span class="l3dx-sale-art l3dx-sale-stocking"><img src="https://vladislavmaltsev3d.github.io/cameramaster_free/media/Stocking-web-1000.webp" width="1000" height="1255" alt=""></span>
+</a></div>
+
     <header class="system-bar">
       <div class="system-name">Metalworks Material Laboratory</div>
       <div class="system-code">MW / MATERIAL SYSTEM / BUILD 01</div>
@@ -5588,16 +5689,9 @@
       </div>
     </section>
 
-    <section class="launch-sale-image-section reveal" aria-label="Metalworks launch sale">
-      <img
-        src="https://assets.superhivemarket.com/cache/ce5252cbd8aefd3825b3e149d4450db9.jpg"
-        alt="Metalworks launch sale banner"
-        width="2000"
-        height="250"
-        loading="eager">
-    </section>
+    
 <div class="sale-price-note"></div>
-<p class="secondary-sale-banner"><a href="https://superhivemarket.com/creators/lazy3d" target="_blank" rel="noopener noreferrer"><img src="https://assets.superhivemarket.com/cache/a59aacd3ccca178faa1d260fd0ae30dd.jpg" style="max-width:100%;width:100%;display:block;"><br></a></p>
+
     <section class="section reveal" id="overview">
       <div class="section-heading">
         <div class="section-index">01 / Material Application</div>
@@ -7157,5 +7251,64 @@
     })();
   </script>
 
+<script>
+(() => {
+  const title = document.querySelector('.l3dx-sale-title');
+  const discount = document.querySelector('.l3dx-sale-copy strong');
+  const ctx = document.createElement('canvas').getContext('2d');
+  if (!ctx || !('letterSpacing' in ctx)) return;
+  function baseline(el) {
+    const marker = document.createElement('span');
+    marker.style.cssText='display:inline-block;width:0;height:0;vertical-align:baseline';
+    el.appendChild(marker);
+    return marker;
+  }
+  const titleMark=baseline(title), discountMark=baseline(discount);
+  function ink(el) {
+    const css = getComputedStyle(el);
+    ctx.font = css.fontWeight+' '+css.fontSize+' '+css.fontFamily;
+    ctx.letterSpacing = css.letterSpacing;
+    const m = ctx.measureText(el.textContent.toUpperCase());
+    const width = m.actualBoundingBoxLeft + m.actualBoundingBoxRight;
+    const center = (m.actualBoundingBoxRight-m.actualBoundingBoxLeft-m.width-parseFloat(css.paddingRight))/2;
+    return {width,center,ascent:m.actualBoundingBoxAscent,descent:m.actualBoundingBoxDescent};
+  }
+  function fit() {
+    const a=ink(title), b=ink(discount);
+    if (!(a.width>0 && b.width>0)) return;
+    const scale=b.width/a.width;
+    title.style.transform='translateX('+(b.center-scale*a.center)+'px) scale('+scale+')';
+    const bottom=titleMark.getBoundingClientRect().top+scale*a.descent;
+    const top=discountMark.getBoundingClientRect().top-b.ascent;
+    const gap=3;
+    title.style.transform='translate('+(b.center-scale*a.center)+'px,'+(top-bottom-gap)+'px) scale('+scale+')';
+  }
+  fit();
+  document.fonts.ready.then(fit);
+  const observer = new ResizeObserver(fit);
+  observer.observe(discount);
+  observer.observe(title);
+})();
+</script>
+<script>
+// Sample smooth, periodic motion on threes at a nominal 60 fps.
+(() => {
+  const style = document.createElement('style');
+  function drift(name, seconds, phase, amplitude) {
+    const count = seconds * 20;
+    const frames = [];
+    for (let i=0; i<=count; i++) {
+      const t = 2*Math.PI*i/count;
+      const x = amplitude*(3.3*Math.sin(2*t+phase)+1.2*Math.sin(3*t+0.6));
+      const y = amplitude*(3.7*Math.sin(3*t+phase)+1.25*Math.cos(2*t-0.8)+0.55*Math.sin(5*t));
+      const angle = amplitude*(2.45*Math.sin(2*t+phase-1.2)+1.05*Math.cos(3*t+phase));
+      frames.push(`${100*i/count}%{transform:translate(${x.toFixed(3)}%,${y.toFixed(3)}%) rotate(${angle.toFixed(3)}deg) scale(.91)}`);
+    }
+    return '@keyframes '+name+'{'+frames.join('')+'}';
+  }
+  style.textContent=drift('treeXmasDrift',12,0.2,0.87)+drift('sockXmasDrift',11,2.1,1.08);
+  document.head.appendChild(style);
+})();
+</script>
 </body>
 </html>
